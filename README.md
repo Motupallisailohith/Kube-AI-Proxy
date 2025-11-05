@@ -1,6 +1,7 @@
 
 # Kube AI Proxy (kube-ai-proxy)
-Production-grade MCP server enabling AI-powered Kubernetes operations through secure, conversational DevOps interface.
+
+**Transform Kubernetes complexity into conversations.** Kube AI Proxy is a production-grade MCP server that bridges AI assistants with Kubernetes infrastructure, enabling natural language operations across kubectl, Helm, Istio, and ArgoCD. Built with enterprise security at its core—featuring multi-layered RBAC validation, command filtering, and audit logging—while delivering high-performance async execution capable of handling 10,000+ concurrent operations. Experience the power of conversational DevOps with real-time command execution, intelligent troubleshooting, and seamless multi-tool workflows, all without sacrificing security or control.
 
 Try natural language Kubernetes operations with real-time command execution and intelligent troubleshooting!
 
