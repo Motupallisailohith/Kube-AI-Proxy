@@ -5,6 +5,31 @@
 
 Try natural language Kubernetes operations with real-time command execution and intelligent troubleshooting!
 
+### 🛠️ **Tech Stack**
+
+**Core Framework & Protocol:**
+- **FastMCP** - Modern Python MCP (Model Context Protocol) server framework for AI-native integrations
+- **Python 3.13** - Leveraging latest async/await capabilities for high-performance concurrent operations
+- **JSON-RPC 2.0** - Standards-based communication protocol over stdio/SSE transports
+
+**Infrastructure & DevOps Tools:**
+- **kubectl v1.33.0** - Official Kubernetes CLI for cluster management
+- **Helm v3.17.3** - Package manager for Kubernetes applications
+- **Istio v1.25.2** - Service mesh for advanced traffic management
+- **ArgoCD v2.14.11** - GitOps continuous delivery for Kubernetes
+
+**Security & Validation:**
+- **Pydantic v2.0+** - Runtime type validation and data modeling
+- **Custom RBAC Engine** - Real-time Kubernetes permission validation
+- **Command Whitelisting** - Multi-layer security validation pipeline
+
+**Deployment & Containerization:**
+- **Docker (Multi-stage builds)** - Slim production images with pre-installed CLI tools
+- **Python asyncio** - Native async subprocess management for 10k+ concurrent operations
+
+**How It Works:**
+The architecture uses FastMCP to expose Kubernetes operations as MCP tools that AI assistants can call. Each command flows through a security validation pipeline (syntax → RBAC → dangerous command filtering) before async execution via Python's subprocess module. The Docker container bundles all CLI tools with a non-root user, ensuring portable and secure deployments across any environment.
+
 ###  **Demo Features:**
 - **Conversational Kubernetes Management** - Deploy, scale, and troubleshoot using natural language
 - **Real-time Command Execution** - Watch kubectl, Helm, Istio, and ArgoCD commands execute safely
